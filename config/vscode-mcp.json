@@ -1,0 +1,8 @@
+{
+  "servers": {
+    "easyimate": {
+      "type": "http",
+      "url": "https://easyimate.com/mcp"
+    }
+  }
+}
