@@ -1,1 +1,19 @@
-{"$schema":"https://static.modelcontextprotocol.io/schemas/2025-09-29/server.json","description":"Make narrated 2D animated videos (explainers, ads, lessons, charts, maps, stories, social shorts) in 26 looks and 31 languages from a sentence or script: free plan with key frames to approve first, free first video (up to 2 min), then render an MP4 (up to 4K) with voiceover, music and SRT captions.","name":"com.easyimate/easyimate","remotes":[{"type":"streamable-http","url":"https://easyimate.com/mcp"}],"repository":{"id":"easyimate/easyimate-mcp","url":"https://github.com/easyimate/easyimate-mcp"},"status":"active","version":"2.0.0","websiteUrl":"https://easyimate.com"}
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "description": "Make narrated 2D animated explainer videos in 26 looks and 31 languages, from a sentence or script.",
+  "name": "com.easyimate/easyimate",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://easyimate.com/mcp"
+    }
+  ],
+  "repository": {
+    "id": "easyimate/easyimate-mcp",
+    "url": "https://github.com/easyimate/easyimate-mcp",
+    "source": "github"
+  },
+  "status": "active",
+  "version": "2.0.0",
+  "websiteUrl": "https://easyimate.com"
+}
